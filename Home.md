@@ -1,5 +1,11 @@
-- [ ] Incorporate  dplyr's `which_case` function inside of mutate (instead of nested if-else solution) in Week 3's lecture notes. But I'll wait until version 0.6 of dplyr is released since this seems to have added the mutate functionality.
-- [ ] Check that MASS is not loaded after dplyr in any of the tutorials since the former's select function will override that of dplyr.
+- [ ] Incorporate  `dplyr`'s `case_when` function inside of `mutate` (instead of nested if-else solution) in Week 3's lecture notes. But I'll wait until version 0.6 of `dplyr` is released since this seems to have added the `mutate` functionality.
+- [ ] I need to add a dedicated section on conditional operations such as `ifelse` and alternatives like `case_when`. Also, need I to mention that `ifelse` does not preserve type (a good alternative may be `dplyr`'s `if_else`).
+- [ ] Evaluate `forcats` functionality, I may have students use this package for factor manipulation instead of base functionality.
+- [ ] Check that `MASS` is not loaded after `dplyr` in any of the tutorials since the former's `select` function will override that of `dplyr`.
+- [ ] Add the count operator `n()` to the `dplyr` tutorial
+- [ ] Move the data preparation section in the ggplot tutorial to its own page or section under the Data Manipulation rubric. It's complex enough to require its own space outside of the plotting tutorial.
+- [ ] In [the qqplot tutorial](http://mgimond.github.io/ES218/Week05b.html#using-the-base-qqplot), I have students create a `qqplot` data.frame. At some point, I may want to show them how to embed the call to `qqplot` in a piping operation.
+
 
 
 
