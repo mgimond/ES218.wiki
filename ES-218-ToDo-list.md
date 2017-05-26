@@ -3,7 +3,7 @@
 - [ ] Evaluate `forcats` functionality, I may have students use this package for factor manipulation instead of base functionality.
 - [ ] Check that `MASS` is not loaded after `dplyr` in any of the tutorials since the former's `select` function will override that of `dplyr`.
 - [ ] Add the count operator `n()` to the `dplyr` tutorial
-- [ ] Move the data preparation section in the ggplot tutorial to its own page or section under the Data Manipulation rubric. It's complex enough to require its own space outside of the plotting tutorial.
+- [x] Move the data preparation section in the ggplot tutorial to its own page or section under the Data Manipulation rubric. It's complex enough to require its own space outside of the plotting tutorial.
 - [ ] In [the qqplot tutorial](http://mgimond.github.io/ES218/Week05b.html#using-the-base-qqplot), I have students create a `qqplot` data.frame. At some point, I may want to show them how to embed the call to `qqplot` in a piping operation.
 - [ ] Add a section on `ggplot::coord_trans()` (e.g. `coord_trans(x=scales::boxcox_trans(-0.2))`). Compare its output to that of plotted re-expressed variables. Also, note how it will _transform_ any fitted lines.
 - [ ] a section on mosaic plots is needed somewhere under the two-way table rubric.
