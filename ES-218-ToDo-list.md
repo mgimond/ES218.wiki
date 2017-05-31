@@ -9,6 +9,7 @@
 - [x] Add a section on `ggplot::coord_trans()` (e.g. `coord_trans(x=scales::boxcox_trans(-0.2))`). Compare its output to that of plotted re-expressed variables. Also, note how it will _transform_ any fitted lines.
 - [x] Assign a different variable to the color geom in the ggplot's color section.
 - [ ] a section on mosaic plots is needed somewhere under the two-way table rubric.
+- [ ] replace median polish animation with static views
 - [ ] Boolean: `a=="B" | a == "C"` vs. `a==c("B","C")`
 
 
