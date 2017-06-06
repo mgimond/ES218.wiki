@@ -11,7 +11,7 @@
 - [x] Assign a different variable to the color geom in the ggplot's color section.
 - [ ] a section on mosaic plots is needed somewhere under the two-way table rubric.
 - [ ] replace median polish animation with static views
-- [ ] Boolean: `a=="B" | a == "C"` vs. `a==c("B","C")`
+- [x] Boolean: `a=="B" | a == "C"` vs. `a==c("B","C")`
 
 
 
