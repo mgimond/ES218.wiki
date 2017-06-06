@@ -1,6 +1,6 @@
-- [ ] Incorporate  `dplyr`'s `case_when` function inside of `mutate` (instead of nested if-else solution) in Week 3's lecture notes. But I'll wait until version 0.6 of `dplyr` is released since this seems to have added the `mutate` [functionality](https://github.com/tidyverse/dplyr/issues/1719).
+- [x] Incorporate  `dplyr`'s `case_when` function inside of `mutate` (instead of nested if-else solution) in Week 3's lecture notes. But I'll wait until version 0.6 of `dplyr` is released since this seems to have added the `mutate` [functionality](https://github.com/tidyverse/dplyr/issues/1719).
 - [ ] Do away with any references to `mutate_each` and `summarise_each` since these will be deprecated in favor of `mutate_all/at/if`
-- [ ] I need to add a dedicated section on conditional operations such as `ifelse` and alternatives like `case_when`. Also, I need to mention that `ifelse` does not preserve type (a good alternative may be `dplyr`'s `if_else`).
+- [x] I need to add a dedicated section on conditional operations such as `ifelse` and alternatives like `case_when`. Also, I need to mention that `ifelse` does not preserve type (a good alternative may be `dplyr`'s `if_else`).
 - [x] Evaluate `forcats` functionality, I may have students use this package for factor manipulation instead of base functionality. One example of its function is `fct_reorder` in the geom_bar section of the ggplot tutorial. 
 - [ ] Another useful function is `fct_recode` for recoding levels in a piping operation.
 - [ ] Check that `MASS` is not loaded after `dplyr` in any of the tutorials since the former's `select` function will override that of `dplyr`.
