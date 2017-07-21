@@ -9,8 +9,8 @@
 - [ ] In [the qqplot tutorial](http://mgimond.github.io/ES218/Week05b.html#using-the-base-qqplot), I have students create a `qqplot` data.frame. At some point, I may want to show them how to embed the call to `qqplot` in a piping operation.
 - [x] Add a section on `ggplot::coord_trans()` (e.g. `coord_trans(x=scales::boxcox_trans(-0.2))`). Compare its output to that of plotted re-expressed variables. Also, note how it will _transform_ any fitted lines.
 - [x] Assign a different variable to the color geom in the ggplot's color section.
-- [ ] a section on mosaic plots is needed somewhere under the two-way table rubric.
-- [ ] replace median polish animation with static views
+- [ ] a section on mosaic plots is needed somewhere under the two-way table rubric (but this may require adding a section on frequency/count tables since the two-way table rubric focuses on continuous variables).
+- [x] replace median polish animation with static views
 - [x] Boolean: `a=="B" | a == "C"` vs. `a==c("B","C")`
 
 
